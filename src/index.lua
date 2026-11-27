@@ -1,0 +1,2 @@
+-- seed-guard — minimal Lua helper module
+-- Author: @weber2hawk
